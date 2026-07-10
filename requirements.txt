@@ -1,0 +1,9 @@
+yfinance
+pandas
+numpy
+matplotlib
+scikit-learn
+hmmlearn
+cvxpy
+ipykernel   # run regime_shift_capstone.ipynb (VS Code); browser: pip install notebook
+git
